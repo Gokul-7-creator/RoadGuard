@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROADGUARD AI · Road safety intelligence</title>
+<meta name="description" content="Software-only AI research prototype for two-wheeler and pedestrian safety: near-miss detection, explainable risk, pedestrian movement states, what-if simulation and a multilingual assistant.">
+<meta name="theme-color" content="#f3efe6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2317160f'/><path d='M16 6v4M16 14v4M16 22v4' stroke='%23e0560f' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="/static/css/base.css">
+<link rel="stylesheet" href="/static/css/landing.css">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+</head>
+<body>
+
+<!-- Landing page: built by js/landing.js so it can be translated -->
+<div id="landing" hidden></div>
+
+<!-- App shell -->
+<div id="app" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="#/"><span class="brand-mark"><i></i></span><span class="brand-name">RoadGuard<small>AI · road safety</small></span></a>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="btn icon ghost menu-btn" id="menu-btn" aria-label="Menu"><span data-ico="menu"></span></button>
+      <div class="picker"><label for="session-picker" data-i18n>Showing results for</label><select id="session-picker"></select></div>
+      <div class="spacer"></div>
+      <div class="seg lang-seg" id="lang-seg" role="group" aria-label="Language">
+        <button class="lang-btn" data-lang="en">EN</button><button class="lang-btn" data-lang="ta">தமிழ்</button><button class="lang-btn" data-lang="hi">हिन्दी</button>
+      </div>
+    </header>
+    <section class="intro" id="intro"></section>
+    <section id="view" tabindex="-1"></section>
+    <nav class="pager" id="pager" aria-label="Demo steps"></nav>
+  </div>
+</div>
+
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
